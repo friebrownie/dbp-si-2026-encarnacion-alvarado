@@ -1,4 +1,4 @@
-﻿# Desarrollo Basado en Plataformas
+# Desarrollo Basado en Plataformas
 
 ## Información académica
 
@@ -113,7 +113,7 @@ El flujo de trabajo contempla:
 - Integración de modificaciones mediante Pull Requests.
 - Revisión conjunta de la documentación y el código.
 - Registro de coautoría en las contribuciones compartidas.
-  
+
 ---
 
 Universidad Técnica de Manabí | 2026
