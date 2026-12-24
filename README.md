@@ -81,15 +81,6 @@ npm install
 node server.js
 ```
 
-### Acceder a las aplicaciones
-
-Abrir el navegador en:
-
-http://localhost:3000
-
-Ejecutar un proyecto a la vez para evitar conflictos
-con el puerto 3000.
-
 ## Control de versiones
 
 Se emplean los comandos git clone, git add, git commit,
@@ -98,6 +89,21 @@ y mantener sincronizado el repositorio compartido.
 
 Las dependencias de Node.js y las bases de datos locales
 se excluyen mediante el archivo .gitignore.
+
+## Trabajo colaborativo
+
+El repositorio se desarrolla de manera colaborativa entre
+los integrantes del equipo, utilizando Git y GitHub como
+herramientas de control de versiones.
+
+El flujo de trabajo contempla:
+
+- Organización independiente de las prácticas académicas.
+- Creación de ramas para incorporar mejoras.
+- Registro de cambios mediante commits descriptivos.
+- Integración de modificaciones mediante Pull Requests.
+- Revisión conjunta de la documentación y el código.
+- Registro de coautoría en las contribuciones compartidas.
 
 ---
 
