@@ -13,7 +13,7 @@
 
 | Nombres y apellidos | Usuario de GitHub |
 |---|---|
-| Fricson Yahir Encarnación Gómez | [fricson-encarnacion](https://github.com/fricson-encarnacion) |
+| Fricson Yahir Encarnación Gómez | [friebrownie](https://github.com/friebrownie) |
 | Jhonny Boris Alvarado Junqui | [Jhonny06-bit](https://github.com/Jhonny06-bit) |
 
 ## Descripción del repositorio
@@ -57,7 +57,7 @@ actualización y eliminación de productos.
 ### Clonar el repositorio
 
 ```bash
-git clone https://github.com/fricson-encarnacion/dbp-si-2026-encarnacion-alvarado.git
+git clone https://github.com/friebrownie/dbp-si-2026-encarnacion-alvarado.git
 cd dbp-si-2026-encarnacion-alvarado
 ```
 
@@ -99,6 +99,21 @@ y mantener sincronizado el repositorio compartido.
 Las dependencias de Node.js y las bases de datos locales
 se excluyen mediante el archivo .gitignore.
 
+## Trabajo colaborativo
+
+El repositorio se desarrolla de manera colaborativa entre
+los integrantes del equipo, utilizando Git y GitHub como
+herramientas de control de versiones.
+
+El flujo de trabajo contempla:
+
+- Organización independiente de las prácticas académicas.
+- Creación de ramas para incorporar mejoras.
+- Registro de cambios mediante commits descriptivos.
+- Integración de modificaciones mediante Pull Requests.
+- Revisión conjunta de la documentación y el código.
+- Registro de coautoría en las contribuciones compartidas.
+  
 ---
 
 Universidad Técnica de Manabí | 2026
