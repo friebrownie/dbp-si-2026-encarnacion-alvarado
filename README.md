@@ -81,15 +81,6 @@ npm install
 node server.js
 ```
 
-### Acceder a las aplicaciones
-
-Abrir el navegador en:
-
-http://localhost:3000
-
-Ejecutar un proyecto a la vez para evitar conflictos
-con el puerto 3000.
-
 ## Control de versiones
 
 Se emplean los comandos git clone, git add, git commit,
