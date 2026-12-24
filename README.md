@@ -1,4 +1,4 @@
-﻿# Desarrollo Basado en Plataformas
+# Desarrollo Basado en Plataformas
 
 ## Información académica
 
@@ -13,7 +13,7 @@
 
 | Nombres y apellidos | Usuario de GitHub |
 |---|---|
-| Fricson Yahir Encarnación Gómez | [fricson-encarnacion](https://github.com/fricson-encarnacion) |
+| Fricson Yahir Encarnación Gómez | [friebrownie](https://github.com/friebrownie) |
 | Jhonny Boris Alvarado Junqui | [Jhonny06-bit](https://github.com/Jhonny06-bit) |
 
 ## Descripción del repositorio
@@ -57,7 +57,7 @@ actualización y eliminación de productos.
 ### Clonar el repositorio
 
 ```bash
-git clone https://github.com/fricson-encarnacion/dbp-si-2026-encarnacion-alvarado.git
+git clone https://github.com/friebrownie/dbp-si-2026-encarnacion-alvarado.git
 cd dbp-si-2026-encarnacion-alvarado
 ```
 
@@ -113,5 +113,7 @@ El flujo de trabajo contempla:
 - Integración de modificaciones mediante Pull Requests.
 - Revisión conjunta de la documentación y el código.
 - Registro de coautoría en las contribuciones compartidas.
+
+---
 
 Universidad Técnica de Manabí | 2026
